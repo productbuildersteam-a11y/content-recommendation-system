@@ -1,0 +1,38 @@
+[
+  {
+    "category": "Social Media Marketing",
+    "title": "Synthetic example · Instagram Reels storyboard",
+    "content": "Frame a short clip with a question, a demonstration and an invitation to comment.",
+    "external_id": "demo-0"
+  },
+  {
+    "category": "Digital Marketing",
+    "title": "Synthetic example · SEO audit checklist",
+    "content": "Review headings, backlinks and descriptive page titles.",
+    "external_id": "demo-1"
+  },
+  {
+    "category": "AI & Technology",
+    "title": "Synthetic example · Artificial Intelligence lab",
+    "content": "Compare labels on a small hand reviewed sample before choosing a metric.",
+    "external_id": "demo-2"
+  },
+  {
+    "category": "Web Development",
+    "title": "Synthetic example · JavaScript on the web",
+    "content": "Pair each form control with a visible label and check keyboard access.",
+    "external_id": "demo-3"
+  },
+  {
+    "category": "Event Planning",
+    "title": "Synthetic example · Wedding venue walk-through",
+    "content": "Check access routes and event logistics before announcing arrival times.",
+    "external_id": "demo-4"
+  },
+  {
+    "category": "Business & Startups",
+    "title": "Synthetic example · Business planning",
+    "content": "Interview customers about the last time they solved a similar problem.",
+    "external_id": "demo-5"
+  }
+]

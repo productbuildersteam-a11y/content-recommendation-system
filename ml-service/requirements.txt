@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic-settings
+numpy
+pandas
+scikit-learn
+joblib
+openpyxl
+xlrd
+pypdf
+defusedxml
+charset-normalizer

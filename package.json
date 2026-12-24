@@ -1,0 +1,44 @@
+{
+  "name": "content-recommendation-system",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "admin",
+    "backend"
+  ],
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "concurrently -k npm:dev:*",
+    "dev:frontend": "node scripts/start.mjs frontend",
+    "dev:admin": "node scripts/start.mjs admin",
+    "dev:backend": "node scripts/start.mjs backend",
+    "dev:ml": "node scripts/start.mjs ml",
+    "build": "npm run build --workspaces",
+    "lint": "oxlint backend/src frontend/app frontend/components admin/app admin/components admin/lib scripts && npm run lint --workspaces",
+    "test": "node --test backend/tests/*.mjs && cd ml-service && .venv\\Scripts\\python.exe -m unittest discover tests",
+    "db:migrate": "node scripts/db.mjs migrate",
+    "db:seed": "node scripts/db.mjs seed",
+    "create:super-admin": "node scripts/db.mjs super",
+    "test:admin": "node scripts/verify-admin.mjs",
+    "db:taxonomy": "node scripts/db.mjs taxonomy",
+    "test:taxonomy": "node scripts/verify-taxonomy.mjs",
+    "test:rollback": "cd backend && tsx ../scripts/verify-rollback.mjs",
+    "db:cms": "node scripts/db.mjs cms",
+    "test:cms": "node scripts/verify-cms.mjs",
+    "qa:prepare": "npm run build -w backend && node scripts/qa-prepare.mjs",
+    "qa:backend": "node scripts/qa-backend.mjs",
+    "qa:admin": "node scripts/qa-web.mjs admin",
+    "qa:frontend": "node scripts/qa-web.mjs frontend",
+    "qa:stop-db": "node scripts/qa-stop.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@types/node": "^24",
+    "concurrently": "^9",
+    "dotenv": "^17",
+    "oxlint": "^1.99.0",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9"
+  }
+}

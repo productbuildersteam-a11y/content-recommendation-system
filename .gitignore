@@ -1,0 +1,39 @@
+node_modules/
+.next/
+dist/
+.env*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.tsbuildinfo
+datasets/*/*
+ml-service/models/*
+uploads/*
+!.gitkeep
+*.joblib
+*.pkl
+!.env.super.example
+login-*.png
+
+.cms-qa/
+
+.qa-13306/
+
+.checkpoints/
+
+# Database backups and local archives
+backups/
+*.bak
+*.dump
+*.sql.gz
+*.zip
+*.7z
+
+# Python cache
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
